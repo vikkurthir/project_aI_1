@@ -1,0 +1,1 @@
+InfluxDB’s visual query builder always keeps the Window Period UI visible, even when it’s unused. The only way to truly remove it is to stop using the visual query builder—write your queries entirely in Flux or use a different dashboard tool. If you stick with the visual builder, the best you can do is collapse the Window Period section.
